@@ -9,6 +9,6 @@ Welcome to the datingsapp wiki!
 
 # Project tech
 
-* [Benchmark](https://github.com/lauryngrootfaam/datingsapp/wiki/Benchmarking)
+* [Benchmark](https://github.com/lauryngrootfaam/datingapp/wiki/Benchmarking)
 * [Style Guide](https://github.com/lauryngrootfaam/datingsapp/wiki/Style-guide)
 
