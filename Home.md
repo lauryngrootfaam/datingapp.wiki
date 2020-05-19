@@ -5,7 +5,7 @@ Welcome to the datingsapp wiki!
 * [Progressive enhancement](https://github.com/lauryngrootfaam/datingapp/wiki/Progressive-enhancement)
 
 # Backend
-* [Package & serve](https://github.com/lauryngrootfaam/datingsapp/wiki/Package-and-Serve)
+* [Package & serve](https://github.com/lauryngrootfaam/datingapp/wiki/Package-and-Serve)
 
 # Project tech
 
