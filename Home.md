@@ -1,4 +1,4 @@
-Welcome to the datingsapp wiki!
+Welcome to the datingapp wiki!
 
 
 # Frontend
@@ -10,5 +10,6 @@ Welcome to the datingsapp wiki!
 # Project tech
 
 * [Benchmark](https://github.com/lauryngrootfaam/datingapp/wiki/Benchmarking)
-* [Style Guide](https://github.com/lauryngrootfaam/datingsapp/wiki/Style-guide)
+* [Style guide](https://github.com/lauryngrootfaam/datingapp/wiki/Style-guide)
+
 
